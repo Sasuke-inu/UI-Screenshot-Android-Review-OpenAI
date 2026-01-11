@@ -1,0 +1,6 @@
+# Screenshot Analyzer MCP Dependencies
+# Install with: pip install -r requirements.txt
+
+mcp>=1.0.0        # MCP SDK for Model Context Protocol
+httpx>=0.25.0     # Async HTTP client for OpenAI API
+Pillow>=10.0.0    # Image processing (compression, format conversion)
